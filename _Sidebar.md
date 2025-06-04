@@ -1,4 +1,6 @@
-[Frequently Asked Questions](https://github.com/iqnite/eggsplode/wiki/Frequently-Asked-Questions)
+# [Frequently Asked Questions](https://github.com/iqnite/eggsplode/wiki/Frequently-Asked-Questions)
+
+# Help Topics
 
 [Gettings Started](https://github.com/iqnite/eggsplode/wiki/Getting-Started)
 
@@ -7,6 +9,8 @@
 [Settings](https://github.com/iqnite/eggsplode/wiki/Settings)
 
 ***
+
+# Quicklinks
 
 [Install](https://iqnite.github.io/eggsplode/install.html)
 
