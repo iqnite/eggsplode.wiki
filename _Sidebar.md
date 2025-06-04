@@ -2,7 +2,7 @@
 
 # Help Topics
 
-[Gettings Started](https://github.com/iqnite/eggsplode/wiki/Getting-Started)
+[Getting Started](https://github.com/iqnite/eggsplode/wiki/Getting-Started)
 
 [Cards](https://github.com/iqnite/eggsplode/wiki/Cards)
 
