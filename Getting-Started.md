@@ -1,4 +1,4 @@
-# Install Eggsplode
+# Installing Eggsplode
 
 1. Open [this link](https://discord.com/oauth2/authorize?client_id=1325443178622484590) to install Eggsplode.
 2. Select one of the following options:
