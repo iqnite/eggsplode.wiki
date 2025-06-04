@@ -1,4 +1,4 @@
-# How to start a game
+# Starting a game
 
 Use the `/start` command to create a new game. Once everyone has joined, select **Start** to begin.
 
