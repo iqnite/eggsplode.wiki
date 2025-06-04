@@ -8,8 +8,6 @@
 
 [Settings](https://github.com/iqnite/eggsplode/wiki/Settings)
 
-***
-
 # Quicklinks
 
 [Install](https://iqnite.github.io/eggsplode/install.html)
