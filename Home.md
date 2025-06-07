@@ -16,4 +16,8 @@ Eggsplode is a Discord bot that allows to play a game similar to the Exploding K
 - [Cards](https://github.com/iqnite/eggsplode/wiki/Cards)
 - [Settings](https://github.com/iqnite/eggsplode/wiki/Settings)
 
+# For Developers
+
+- [Setting up the test version](https://github.com/iqnite/eggsplode/wiki/Setting-up-the-test-version)
+
 ![Banner](https://iqnite.github.io/images/eggsplode_banner.png)
