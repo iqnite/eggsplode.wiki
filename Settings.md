@@ -7,17 +7,21 @@ Game settings can be found below the *Players* list when sending `/start`.
 
 Eggspansions add cards and new mechanics to the game. A full list is available [here](https://github.com/iqnite/eggsplode/wiki/Cards).
 
-# Short Mode
+# Balancing Settings
 
-When enabled, the Short Mode removes 50-66% of the cards from the deck, making the game faster. If set to *Auto*, it will be enabled automatically if there are only 2 players.
+The balancing settings allow to fine-tune card counts and timers. The following settings are available:
 
-# Advanced Settings
-
-Advanced settings allow to fine-tune card counts and timers. The following settings are available:
-
-- Eggsplode card count (1-100)
-- Defuse card count (1-100)
-- Turn timer (in seconds, 10-600)
+- Maximum cards in deck *(new in `v1.4`)*
+- Eggsplode cards in deck (1-100)
+- Defuse cards in deck (1-100)
+- Turn timer (in seconds, 10-120)
 
 > [!WARNING]
-> Editing turn timers is experimental and might lead to game crashes after long periods of inactivity.
+> Editing turn timers is still in beta.
+
+# Short Mode
+
+> [!NOTE]
+> This setting has been moved to the Balancing Settings in `v1.4`.
+
+When enabled, the Short Mode removes 50-66% of the cards from the deck, making the game faster. If set to *Auto*, it will be enabled automatically if there are only 2 players.
