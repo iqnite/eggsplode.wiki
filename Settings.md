@@ -12,10 +12,12 @@ Eggspansions add cards and new mechanics to the game. A full list is available [
 The balancing settings allow to fine-tune card counts and timers. The following settings are available:
 
 - Maximum cards in deck *(new in `v1.4`)*
+  - Special cards, such as Eggsplode, Defuse, and Radioeggtive, will be added to the deck regardless of this setting
 - Eggsplode cards in deck (1-100)
+  - The amount of Eggsplode cards might be increased if the amount set is not enough
 - Defuse cards in deck (1-100)
 - Turn timer (in seconds, 10-120)
-
+  
 > [!WARNING]
 > Editing turn timers is still in beta.
 
