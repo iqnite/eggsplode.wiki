@@ -1,0 +1,1 @@
+[**Credits**](https://github.com/iqnite/eggsplode?tab=readme-ov-file#credits)
