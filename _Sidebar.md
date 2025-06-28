@@ -15,5 +15,6 @@
 # For Developers
 
 - [Setting up the test version](https://github.com/iqnite/eggsplode/wiki/Setting-up-the-test-version)
+- [Reference](https://github.com/iqnite/eggsplode/wiki/Eggsplode-API-Reference)
 
 ![Banner](https://iqnite.github.io/images/eggsplode_banner.png)
