@@ -105,7 +105,7 @@ _Deck Count: 4*_
 # Wise-Cracker Eggspansion
 
 > [!NOTE]
-> The following cards are new in `v1.4`.
+> The following cards are new in `v1.4` and subject to change.
 
 ## 🧠 Wise-Cracker
 
