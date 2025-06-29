@@ -5,14 +5,16 @@
 
 # Messages
 
-To keep the short and modular, you should not hardcode human-readable text. It is good practice to place it in `resources/messages.json` and reference it with `format_message` in the code instead. If your text contains newlines, you can also use a list containing multiple strings instead of a single string. See the example below for better understanding.
+To keep the code short and modular, you should not hardcode human-readable text. It is good practice to place it in `resources/messages.json` and reference it with `format_message` in the code instead.
+
+If your text contains newlines, you can also use a list containing multiple strings instead of a single string. See the example below for better understanding.
 
 > [!CAUTION]
 > Be careful when using format arguments on list messages, as the `.format()` function is called on each line. It is recommended to use inline `\n` instead of lists when using format arguments.
 
 The `format_message` function is very useful to get human-readable text from `messages.json` and format it automatically.
 
-For example, let's say our `messages.json` file contains this line:
+For example, let's say our `messages.json` file looks like this:
 
 ```json
 {
@@ -37,7 +39,7 @@ print(format_message("bye"))
 
 The output of the program will look like this:
 
-```txt
+```markdown
 Hello, my name is John.
 Once upon a time, there was a Discord bot called Eggsplode.
 Eggsplode allowed to play card games in chat.
@@ -64,7 +66,7 @@ print(replace_emojis("This is a bomb: 💣"))
 
 The above code will produce the following output:
 
-```txt
+```markdown
 This is a bomb: <:bomb:1356288709011702083>
 ```
 
@@ -88,7 +90,7 @@ print("Card ID: " + get_card_by_title("Alter the Future", match_case=False))
 
 Returns:
 
-```txt
+```markdown
 Card ID: alter_future
 ```
 
@@ -103,7 +105,7 @@ print(tooltip("skip"))
 
 Returns:
 
-```txt
+```markdown
 [**Skip**](https://github.com/iqnite/eggsplode/wiki/Cards \"End your turn without drawing.\")
 ```
 
@@ -124,7 +126,7 @@ Again, this might look like gibberish to you, but when sent on Discord, it will 
 - `INFO (dict)`: General constant information about the app, such as the version number.
 - `CONFIG (dict)`: Contains local configuration for the app, such as log level.
   - `TEST_GUILD_ID (int)`: Shorthand for `CONFIG.get("test_guild_id")`, the ID of the server in which the management commands should be available.
-- `MESSAGES (dict)`: Contains messages displayed to the users through UI components.
+- `MESSAGES (dict)`: Contains messages displayed to the users through UI components. Used by `format_message`.
 - `CARDS (dict)`: Contains [card information](https://github.com/iqnite/eggsplode/wiki/Card-modules).
 - `EXPANSIONS (dict)`: Contains name and emoji of each expansion.
-- `EMOJIS (dict)`: Contains custom replacements for emojis.
+- `EMOJIS (dict)`: Contains custom replacements for emojis. Mostly used by `replace_emojis` and `format_message`.
