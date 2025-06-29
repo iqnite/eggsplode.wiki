@@ -38,7 +38,7 @@ Every card in an expansion needs to be added to `resources/cards.json` in the fo
 - `description`: A brief description of what the card does, shown in the play menu and when hovering over the card. (required)
 - `emoji`: An emoji that should represent the card, shown next to the title. (required)
 - `count`: The amount of cards that should be placed in the initial deck, before cards are handed to the players. Will be increased when there are more than 5 players. (default: `0`)
-- `usable`: Whether the card can be played during normal turns (by using the *Play* button in the menu) (default: `false`)
+- `usable`: Whether the card can be played during normal turns (by using the _Play_ button in the menu) (default: `false`)
 - `explicit`: If set to `false`, the default Nope prompt is shown when this card is played. Setting this to `true` assumes that either a custom Nope mechanism is being used or the card cannot be noped. (default: `false`)
 - `expansion`: The expansion the card belongs to. (default: `base`)
 
@@ -73,8 +73,6 @@ async def shuffle(
     ...
 ```
 
-You can find more information on writing action functions [here](https://github.com/iqnite/eggsplode/wiki/Actions).
-
 ## Draw actions
 
 Draw actions are functions that are called when a card is drawn. They are exposed through a dictionary, like this:
@@ -103,8 +101,6 @@ async def eggsplode(
 ):
     ...
 ```
-
-You can find more information on writing action functions [here](https://github.com/iqnite/eggsplode/wiki/Actions).
 
 ## Turn warnings
 
