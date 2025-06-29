@@ -2,7 +2,7 @@
 
 An event can call multiple functions at once.
 
-To subscribe (aka add functions) to an event, use `Event += Function`. To unsubscribe, use `-=` instead. Subscribed functions can be both synchronous and asynchronous.
+To subscribe (aka add functions) to an event, use `Event += Function`. To unsubscribe, use `-=` instead. Subscribed functions can be both synchronous or asynchronous.
 
 To notify (aka call all functions that have subscribed to) an event, use `await Event()`. Optionally, positional and keyword arguemnts can be passed to the event call.
 
