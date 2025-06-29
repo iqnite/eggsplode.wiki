@@ -1,6 +1,3 @@
-> [!CAUTION]
-> This article is still under construction and incomplete.
-
 `strings.py` contains useful functions that can be used to get and format commonly used strings.
 
 # Messages
