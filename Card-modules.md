@@ -51,7 +51,7 @@ if TYPE_CHECKING:
     from eggsplode.core import Game
 
 async def shuffle(
-    game: Game, interaction: discord.Interaction
+    game: "Game", interaction: discord.Interaction
 ):
     ...
 ```
@@ -82,7 +82,7 @@ if TYPE_CHECKING:
     from eggsplode.core import Game
 
 async def eggsplode(
-    game: Game, interaction: discord.Interaction, timed_out: bool = False
+    game: "Game", interaction: discord.Interaction, timed_out: bool = False
 ):
     ...
 ```
