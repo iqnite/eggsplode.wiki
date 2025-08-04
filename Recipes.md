@@ -28,4 +28,56 @@ Every recipe is a JSON object that **can** have the following values:
 
 # Cards
 
-...
+Every item in the `cards` object represents a card and how it should be handled at game start.
+
+## Card amount
+
+The simplest format contains the card ID and amount:
+
+```json
+"reverse": 4
+```
+
+In this case, `reverse` is the card ID, and `4` is the amount that should be put in the deck.
+
+## Advanced properties
+
+If more control is needed, a card can be added as an object instead:
+
+```json
+"reverse": {
+    "amount": 4,
+    "preserve": true,
+    "hand_out": 1
+}
+```
+
+### `amount`
+
+How many of that card should be added to the deck at the beginning, **before** handing out to players.
+
+### `auto_amount`
+
+To be used **instead** of `amount` to define the amount in the deck relative to the amount of players.
+
+For example, if there are 4 players, `"auto_amount": -1` will insert 3 (= 4 - 1) of that card.
+
+### `hand_out`
+
+How many of that card every player should have at the beginning. Does **not** remove cards from the deck.
+
+For example, if `hand_out` is 2 and `amount` is 4, every player will have 2 of that card, and there will be 4 of that card in the deck.
+
+### `expand_beyond`
+
+Starting at which amount of players the amount of cards should be multiplied.
+
+The default value is 5.
+
+If set to `null`, the card will not be multiplied.
+
+For example, if `expand_beyond` is 5 and `amount` is `4`, there will be 4 of that card with 2-4 players, 8 with 5-8 players, 12 with 9-12 players, and so on.
+
+### `preserve`
+
+If set to `true`, the card will not be removed being removed to conform the **Maximum cards in deck** [setting](https://github.com/iqnite/eggsplode/wiki/Settings#balancing-settings).
