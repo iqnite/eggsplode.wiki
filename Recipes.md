@@ -62,6 +62,9 @@ To be used **instead** of `amount` to define the amount in the deck relative to 
 
 For example, if there are 4 players, `"auto_amount": -1` will insert 3 (= 4 - 1) of that card.
 
+> [!IMPORTANT]
+> If the amount of **Eggsplode** and **Radioeggtive** cards in the deck is lower than the amount of players minus 1, additional **Eggsplode** cards will be inserted, regardless of amount settings. This is to make sure that every player has a way to die, preventing the deck from running out of cards.
+
 ### `hand_out`
 
 How many of that card every player should have at the beginning. Does **not** remove cards from the deck.
@@ -80,4 +83,4 @@ For example, if `expand_beyond` is 5 and `amount` is `4`, there will be 4 of tha
 
 ### `preserve`
 
-If set to `true`, the card will not be removed being removed to conform the **Maximum cards in deck** [setting](https://github.com/iqnite/eggsplode/wiki/Settings#balancing-settings).
+If set to `true`, the card will not be removed to fit the **Maximum cards in deck** [setting](https://github.com/iqnite/eggsplode/wiki/Settings#balancing-settings).
