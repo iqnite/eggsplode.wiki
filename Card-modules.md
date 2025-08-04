@@ -1,5 +1,5 @@
 > [!CAUTION]
-> This article is outdated and does not reflect the current version of Eggsplode.
+> This article might be outdated and not reflect the current version of Eggsplode.
 
 The `eggsplode/cards` folder contains modules with the classes and functions that execute the card actions of the base game and expansions. Modules may import from each other, however circular dependencies are not allowed. If a class or function is required by multiple expansions, moving it to a separate module should be considered.
 
@@ -45,8 +45,10 @@ Every function in the play actions must be asynchronous and accept the following
 For example:
 
 ```python
+from typing import TYPE_CHECKING
 import discord
-from eggsplode.core import Game
+if TYPE_CHECKING:
+    from eggsplode.core import Game
 
 async def shuffle(
     game: Game, interaction: discord.Interaction
@@ -74,8 +76,10 @@ Every function in the draw actions must be asynchronous and accept the following
 For example:
 
 ```python
+from typing import TYPE_CHECKING
 import discord
-from eggsplode.core import Game
+if TYPE_CHECKING:
+    from eggsplode.core import Game
 
 async def eggsplode(
     game: Game, interaction: discord.Interaction, timed_out: bool = False
@@ -96,8 +100,10 @@ TURN_WARNINGS = [
 Every function in the turn warnings must accept a `Game` argument and return a `str`. For example:
 
 ```python
-from eggsplode.core import Game
+from typing import TYPE_CHECKING
+if TYPE_CHECKING:
+    from eggsplode.core import Game
 
-def radioeggtive_warning(game: Game) -> str:
+def radioeggtive_warning(game: "Game") -> str:
     ...
 ```
