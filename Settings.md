@@ -13,8 +13,8 @@ Recipes allow to customize which cards are used, how many of them are handed out
 
 The balancing settings allow to fine-tune card counts and timers. The following settings are available:
 
-- Maximum cards in deck *(new in `v1.4`)*
-- Turn timer (in seconds, 10-120)
+- Maximum cards in deck (default: 25)
+- Turn timer (in seconds, 10-120, default: 40)
   
 > [!WARNING]
 > Editing turn timers is still in beta.
