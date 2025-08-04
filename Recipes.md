@@ -76,7 +76,7 @@ The default value is 5.
 
 If set to `null`, the card will not be multiplied.
 
-For example, if `expand_beyond` is 5 and `amount` is `4`, there will be 4 of that card with 2-4 players, 8 with 5-8 players, 12 with 9-12 players, and so on.
+For example, if `expand_beyond` is 5 and `amount` is 4, there will be 4 of that card with 2-4 players, 8 with 5-8 players, 12 with 9-12 players, and so on.
 
 ### `preserve`
 
