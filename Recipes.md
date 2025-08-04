@@ -1,6 +1,3 @@
-> [!CAUTION]
-> This article is still under construction and incomplete.
-
 Recipes allow players to customize which and how many cards are used in a game.
 
 # Structure
