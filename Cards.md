@@ -68,7 +68,7 @@ If you play this while under the effect of another (Targeted) Attegg, the amount
 
 Look at the next 3 cards on the deck and rearrange them in any or you want.
 
-## 🔄️ Reverse
+# 🔄️ Reverse
 
 End your turn without drawing and reverse the order of play.
 
