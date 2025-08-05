@@ -27,6 +27,9 @@ Every recipe is a JSON object that **can** have the following values:
 
 Every item in the `cards` object represents a card and how it should be handled at game start.
 
+> [!NOTE]
+> If the amount of **Eggsplode** and **Radioeggtive** cards in the deck is lower than the amount of players minus 1, additional **Eggsplode** cards will be inserted, regardless of amount settings. This is to make sure that every player has a way to die, preventing the deck from running out of cards.
+
 ## Card amount
 
 The simplest format contains the card ID and amount:
@@ -60,7 +63,7 @@ To be used **instead** of `amount` to define the amount in the deck relative to 
 For example, if there are 4 players, `"auto_amount": -1` will insert 3 (= 4 - 1) of that card.
 
 > [!IMPORTANT]
-> If the amount of **Eggsplode** and **Radioeggtive** cards in the deck is lower than the amount of players minus 1, additional **Eggsplode** cards will be inserted, regardless of amount settings. This is to make sure that every player has a way to die, preventing the deck from running out of cards.
+> If `auto_amount` is set, the `amount` and `expand_beyond` values will have no effect.
 
 ### `hand_out`
 
