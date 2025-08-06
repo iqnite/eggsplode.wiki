@@ -146,3 +146,9 @@ If you play this while under the effect of another (Targeted/Self) Attegg, the a
 End your turn without drawing. If you're under the effect of an Attegg, end all of your turns.
 
 `super_skip`
+
+# ↕️ Swap top and bottom
+
+Swap the top card with the bottom card on the deck.
+
+`swap_top_bottom`
