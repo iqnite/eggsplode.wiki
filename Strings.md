@@ -31,9 +31,9 @@ Hello, my name is John.
 Goodbye!
 ```
 
-## Newlines in messages
+## Line breaks in messages
 
-If your text contains newlines, you can also use a list containing multiple strings instead of a single string. See the example below for better understanding. For example:
+If your text contains line breaks, you can also use a list containing multiple strings instead of a single string. For example:
 
 JSON:
 
@@ -41,7 +41,7 @@ JSON:
 {
   "story": [
     "Once upon a time, there was a Discord bot called {}.",
-    "{} allowed to play card games in chat."
+    "The {} allowed to play card games in chat."
   ]
 }
 ```
@@ -51,18 +51,15 @@ Python:
 ```python
 from eggsplode.strings import format_message
 
-print(format_message("story", "Eggsplode"))
+print(format_message("story", "Eggsplode", "bot"))
 ```
 
 Output:
 
 ```txt
 Once upon a time, there was a Discord bot called Eggsplode.
-Eggsplode allowed to play card games in chat.
+The bot allowed to play card games in chat.
 ```
-
-> [!CAUTION]
-> Be careful when using format arguments on list messages, as the `.format()` function is called on each line. It is recommended to use inline `\n` instead of lists when using format arguments.
 
 # Emojis
 
