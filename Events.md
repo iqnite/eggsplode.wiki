@@ -15,10 +15,16 @@ If the order of function subscription matters (e.g. a function needs to be calle
 
 Every [game](https://github.com/iqnite/eggsplode/wiki/Game-class-reference) notifies and subscribes to certain events.
 
-## `game_start` and `game_end`
+## `action_start`
 
-These events are notified **automatically** once when the game starts and once when it ends.
+Notified **automatically** when an action (play or draw) is started. `Game.paused` is set to `True` when this is called, pausing the turn timer and preventing any cards (except for special ones, such as Nope) from being played afterwards.
 
+## `action_end`
+
+Notified when an action is considered complete and the turn can continue. Restarts the turn timer, sets `Game.paused` to `False`, and sends a message with the turn prompt.
+
+> [!WARNING]
+> Only notify this event if the player is supposed to **continue** their turn afterwards, **not** directly before [`turn_end`](#turn_end). If an action requires additional interaction (such as Altering the Future), make sure this event is notified in all situations (confirmation, timeout, etc.), as the game will not proceed until either `action_end` or `turn_end` are notified.
 ## `turn_start`
 
 Notified **automatically** after the current player is updated. The turn timer is started and the play prompt is shown on notification.
@@ -36,13 +42,6 @@ This is notified when a normal card is drawn, the turn times out, or a card (suc
 
 Notified **automatically** to reset the turn timer. Only used for internal game flow management.
 
-## `action_start`
+## `game_start` and `game_end`
 
-Notified **automatically** when an action (play or draw) is started. `Game.paused` is set to `True` when this is called, pausing the turn timer and preventing any cards (except for special ones, such as Nope) from being played afterwards.
-
-## `action_end`
-
-Notified when an action is considered complete and the turn can continue. Restarts the turn timer, sets `Game.paused` to `False`, and sends a message with the turn prompt.
-
-> [!WARNING]
-> Only notify this event if the player is supposed to **continue** their turn afterwards, **not** directly before [`turn_end`](#turn_end). If an action requires additional interaction (such as Altering the Future), make sure this event is notified in all situations (confirmation, timeout, etc.), as the game will not proceed until either `action_end` or `turn_end` are notified.
+These events are notified **automatically** once when the game starts and once when it ends.
