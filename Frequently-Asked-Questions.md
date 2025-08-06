@@ -4,7 +4,7 @@ You can learn how to use the app [here](https://github.com/iqnite/eggsplode/wiki
 
 # Is Eggsplode affiliated with Exploding Kittens?
 
-No, although the official Exploding Kittens server has installed Eggsplode, it is developed as an independent project by IQBit. 
+No, although the official Exploding Kittens server has installed Eggsplode, it is developed as an independent project. 
 
 # Where is the Favor card?
 
@@ -12,12 +12,12 @@ For technical reasons, don't expect the Favor card to be implemented in the next
 
 # Why does the game make me draw a card automatically?
 
-To prevent trolling and accidental joining, Eggsplode ends turns automatically if you don't play any card for more than 1 minute.
+To prevent trolling and accidental joining, Eggsplode ends turns automatically if you don't play any card for more than 1 minute. This timeout can be configured in the [settiings](https://github.com/iqnite/eggsplode/wiki/Settings#balancing-settings).
 
 # Can I play Eggsplode in DMs?
 
 Yes, Eggsplode is both user- and server-installable, so you can use it anywhere!
 
-# I cannot send commands and get an error saying "The application did not respond"!
+# I cannot send commands and get an error saying "The application did not respond" or "This interaction failed!
 
 This is usually a temporary issue and should go away if you retry after a few seconds. However, if the problem persists, please report it on [GitHub](https://github.com/iqnite/eggsplode/issues/new?template=bug_report.md) or [Discord](https://discord.gg/jhpjeS372p).
