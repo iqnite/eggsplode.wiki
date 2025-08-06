@@ -111,7 +111,7 @@ Card ID: alter_future
 
 ## Insert a tooltip
 
-Want to add those fancy tooltips that show what a card does when you hover over them? The `tooltip` function does that Markdown magic for you! Here's a quick example:
+Want to add those fancy tooltips that show what cards do when you hover over them? The `tooltip` function does that Markdown magic for you! Here's a quick example:
 
 ```python
 from eggsplode.strings import tooltip
