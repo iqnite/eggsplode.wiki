@@ -121,7 +121,9 @@ print(tooltip("skip"))
 Returns:
 
 ```markdown
-[**Skip**](https://github.com/iqnite/eggsplode/wiki/Cards \"End your turn without drawing.\")
+[**🏃‍♂️‍➡️ Skip**](https://github.com/iqnite/eggsplode/wiki/Cards \"End your turn without drawing.\")
 ```
 
 Again, this might look like gibberish to you, but when sent on Discord, it will be converted into a handy tooltip!
+
+By default, the card's emoji is included before the name. To prevent this, set the `emoji` parameter to `False`.
