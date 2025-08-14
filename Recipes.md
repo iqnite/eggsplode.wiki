@@ -78,9 +78,9 @@ For example, if `hand_out` is 2 and `amount` is 4, every player will have 2 of t
 
 Starting at which amount of players the amount of cards should be multiplied.
 
-This cannot be 0. The default value is 5.
-
 If set to `null`, the card will not be multiplied.
+
+This cannot be 0. The default value is 5.
 
 For example, if `expand_beyond` is 5 and `amount` is 4, there will be 4 of that card with 2-4 players, 8 with 5-8 players, 12 with 9-12 players, and so on.
 
