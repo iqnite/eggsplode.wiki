@@ -78,7 +78,7 @@ For example, if `hand_out` is 2 and `amount` is 4, every player will have 2 of t
 
 Starting at which amount of players the amount of cards should be multiplied.
 
-The default value is 5.
+This cannot be 0. The default value is 5.
 
 If set to `null`, the card will not be multiplied.
 
