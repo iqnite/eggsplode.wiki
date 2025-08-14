@@ -21,7 +21,7 @@ Every recipe is a JSON object that **can** have the following values:
 - `description`: The description of the recipe, only used for default recipes.
 - `emoji`: The emoji of the recipe, only used for default recipes.
 - `cards_per_player`: The **maximum** amount of cards handed out to each player at the beginning of the game. (default: `8`)
-- `cards`: An object containing the cards used in the game. More about that in the [cards](cards) section.
+- `cards`: An object containing the cards used in the game. More about that in the [cards](#cards) section.
 
 # Cards
 
@@ -39,6 +39,9 @@ The simplest format contains the card ID and amount:
 ```
 
 In this case, `reverse` is the card ID, and `4` is the amount that should be put in the deck.
+
+> [!TIP]
+> The [cards](cards) page contains a list with all cards you can use and their IDs.
 
 ## Advanced properties
 
