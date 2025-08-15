@@ -1,6 +1,3 @@
-> [!CAUTION]
-> This article might be outdated and not reflect the current version of Eggsplode.
-
 The `eggsplode/cards` folder contains modules with the classes and functions that execute the card actions of the base game and expansions. Modules may import from each other, however circular dependencies are not allowed. If a class or function is required by multiple expansions, moving it to a separate module should be considered.
 
 # Linking cards
