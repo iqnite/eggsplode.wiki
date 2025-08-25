@@ -8,7 +8,7 @@ Every recipe is a JSON object that **can** have the following values:
 {
     "name": "My Recipe",
     "description": "A very cool recipe!",
-    "emoji": "😊",
+    "emoji": "😎",
     "cards_per_player": 8,
     "cards": {
         "nope": 5,
