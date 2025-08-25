@@ -27,8 +27,8 @@ Every recipe is a JSON object that **can** have the following values:
 
 Every item in the `cards` object represents a card and how it should be handled at game start.
 
-> [!NOTE]
-> If the amount of **Eggsplode** and **Radioeggtive** cards in the deck is lower than the amount of players minus 1, additional **Eggsplode** cards will be inserted, regardless of amount settings. This is to make sure that every player has a way to die, preventing the deck from running out of cards.
+> [!TIP]
+> The [cards](cards) page contains a list with all the cards you can use and their IDs.
 
 ## Card amount
 
@@ -40,8 +40,8 @@ The simplest format contains the card ID and amount:
 
 In this case, `reverse` is the card ID, and `4` is the amount that should be put in the deck.
 
-> [!TIP]
-> The [cards](cards) page contains a list with all cards you can use and their IDs.
+> [!NOTE]
+> If the amount of **Eggsplode** and **Radioeggtive** cards in the deck is lower than the amount of players minus 1, additional **Eggsplode** cards will be inserted, regardless of amount settings. This is to make sure that every player has a way to die, preventing the deck from running out of cards.
 
 ## Advanced properties
 
