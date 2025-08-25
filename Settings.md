@@ -13,15 +13,8 @@ Recipes allow to customize which cards are used, how many of them are handed out
 
 The balancing settings allow to fine-tune card counts and timers. The following settings are available:
 
-- Maximum cards in deck (default: 25)
+- Maximum cards in deck
 - Turn timer (in seconds, 10-120, default: 40)
   
 > [!WARNING]
 > Editing turn timers is still in beta.
-
-# Short Mode
-
-> [!NOTE]
-> This setting has been moved to the Balancing Settings in `v1.4`.
-
-When enabled, the Short Mode removes 50-66% of the cards from the deck, making the game faster. If set to *Auto*, it will be enabled automatically if there are only 2 players.
