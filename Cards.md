@@ -92,6 +92,14 @@ Look at the next 3 cards on the deck and rearrange them in any or you want.
 
 `alter_future`
 
+# 🪄 Alter the Future NOW
+
+Look at the next 3 cards on the deck and rearrange them in any or you want.
+
+Can be played anytime.
+
+`alter_future_now`
+
 # 🔄️ Reverse
 
 End your turn without drawing and reverse the order of play.
