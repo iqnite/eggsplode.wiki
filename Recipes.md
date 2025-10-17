@@ -61,7 +61,7 @@ If only the amount is needed, the following short format can be used instead:
 
 To be used **instead** of `amount` to define the amount in the deck relative to the amount of players.
 
-For example, if there are 4 players, `"auto_amount": -1` will insert 3 (= 4 - 1) of that card.
+For example, if there are 4 players, `"auto_amount": -1` will insert 3 (= 4 + (-1)) of that card.
 
 > [!IMPORTANT]
 > If `auto_amount` is set, the `amount` and `expand_beyond` values will have no effect.
