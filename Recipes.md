@@ -55,7 +55,7 @@ If only the amount is needed, the following short format can be used instead:
 ```
 
 > [!NOTE]
-> If the amount of **Eggsplode** and **Radioeggtive** cards in the deck is lower than the amount of players minus 1, additional **Eggsplode** cards will be inserted, regardless of amount settings. This is to make sure that every player has a way to die, preventing the deck from running out of cards.
+> If the amount of **Eggsplode** and **Radioeggtive** cards in the deck is lower than the amount of players minus 1, additional **Eggsplode** cards will be inserted to reach that amount, regardless of the settings. This is to make sure that every player has a way to die, preventing the deck from running out of cards.
 
 ## `auto_amount`
 
@@ -63,7 +63,7 @@ To be used **instead** of `amount` to define the amount in the deck relative to 
 
 For example, if there are 4 players, `"auto_amount": -1` will insert 3 (= 4 + (-1)) of that card.
 
-> [!IMPORTANT]
+> [!NOTE]
 > If `auto_amount` is set, the `amount` and `expand_beyond` values will have no effect.
 
 ## `hand_out`
