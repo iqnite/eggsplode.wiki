@@ -1,13 +1,12 @@
-# [Frequently Asked Questions](https://github.com/iqnite/eggsplode/wiki/Frequently-Asked-Questions)
+[🤖 **Install**](https://iqnite.github.io/eggsplode/install.html)
 
-# Quicklinks
+[🗨️ **Support and community server**](https://iqnite.github.io/eggsplode/discord.html)
 
-- [Install](https://iqnite.github.io/eggsplode/install.html)
-- [Support and community server](https://iqnite.github.io/eggsplode/discord.html)
-- [Website](https://iqnite.github.io/eggsplode/)
+[🌐 **Website**](https://iqnite.github.io/eggsplode/)
 
-# Help Topics
+# Get Help
 
+- [Frequently Asked Questions](https://github.com/iqnite/eggsplode/wiki/Frequently-Asked-Questions)
 - [Getting Started](https://github.com/iqnite/eggsplode/wiki/Getting-Started)
 - [Cards](https://github.com/iqnite/eggsplode/wiki/Cards)
 - [Settings](https://github.com/iqnite/eggsplode/wiki/Settings)
