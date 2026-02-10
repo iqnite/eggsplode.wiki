@@ -8,7 +8,7 @@ No, although the official Exploding Kittens server has installed Eggsplode, it i
 
 # Where is the Favor card?
 
-For technical reasons, don't expect the Favor card to be implemented in the next versions.
+For technical reasons, the Favor card cannot be used in Eggsplode.
 
 # Why does the game make me draw a card automatically?
 
@@ -18,6 +18,6 @@ To prevent trolling and accidental joining, Eggsplode ends turns automatically i
 
 No, right now, Eggsplode can only be played in servers that have installed the app.
 
-# I cannot send commands and get an error saying "The application did not respond" or "This interaction failed!
+# I cannot send commands and get an error saying "The application did not respond" or "This interaction failed"
 
 This is usually a temporary issue and should go away if you retry after a few seconds. However, if the problem persists, please report it on [GitHub](https://github.com/iqnite/eggsplode/issues/new?template=bug_report.md) or [Discord](https://discord.gg/jhpjeS372p).
