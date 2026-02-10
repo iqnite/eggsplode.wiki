@@ -70,7 +70,7 @@ Once this card is face up, you can see it coming in the card selection message.
 
 _Cannot be played or noped._
 
-`radioeggtive`
+`radioeggtive`, `radioeggtive_face_up`
 
 # 🔽 Draw from the bottom
 
