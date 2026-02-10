@@ -4,7 +4,11 @@ You can learn how to use the app [here](https://github.com/iqnite/eggsplode/wiki
 
 # Is Eggsplode affiliated with Exploding Kittens?
 
-No, although the official Exploding Kittens server has installed Eggsplode, it is developed as an independent project. 
+No, although the official Exploding Kittens server has installed Eggsplode, it is developed as an independent project.
+
+# Is Eggsplode free?
+
+Yes, Eggsplode is 100% free and open source. If you want to support me, you can [buy me a coffee](https://buymeacoffee.com/phorb)!
 
 # Where is the Favor card?
 
