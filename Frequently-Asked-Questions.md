@@ -10,10 +10,6 @@ No, although the official Exploding Kittens server has installed Eggsplode, it i
 
 Yes, Eggsplode is 100% free and open source. If you want to support me, you can [buy me a coffee](https://buymeacoffee.com/phorb)!
 
-# Where is the Favor card?
-
-The Favor card is in development and will be added in the next version.
-
 # Why does the game make me draw a card automatically?
 
 To prevent trolling and accidental joining, Eggsplode ends turns automatically if you don't perform any action for a certain time. This timeout can be configured in the [settings](https://github.com/iqnite/eggsplode/wiki/Settings#balancing-settings).

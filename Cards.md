@@ -60,6 +60,20 @@ Privately look at the next 3 cards on the deck, without changing their order.
 
 `see_future` (after `v1.5`) / `predict` (before `v1.5`)
 
+# 🤑 Steal
+
+Steal a random card from an opponent.
+
+`steal`
+
+# ❤️ Begg
+
+Force an opponent to give you a card of their choice.
+
+If no card is selected within 20 seconds, a random card will be given to you.
+
+`begg`
+
 # ☢️ Radioeggtive
 
 If you draw this card face down, put it back into the deck face up. You don't need to use a Defuse.
@@ -109,7 +123,7 @@ End your turn without drawing and reverse the order of play.
 # 🧪 Eggsperiment
 
 > [!NOTE]
-> This card was known as **🧠 Wise-Cracker** before version `1.5`.
+> This card was known as **🧠 Wise-Cracker** prior to version `1.5`.
 
 Make the player with the other Eggsperiment eggsplode or defuse.
 
