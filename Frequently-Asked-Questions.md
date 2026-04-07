@@ -12,7 +12,7 @@ Yes, Eggsplode is 100% free and open source. If you want to support me, you can 
 
 # Where is the Favor card?
 
-For technical reasons, the Favor card cannot be used in Eggsplode.
+The Favor card is in development and will be added in the next version.
 
 # Why does the game make me draw a card automatically?
 
