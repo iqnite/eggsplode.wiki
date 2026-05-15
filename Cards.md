@@ -174,3 +174,7 @@ End your turn without drawing. If you're under the effect of an Attegg, end all 
 Swap the top card with the bottom card on the deck.
 
 `swap_top_bottom`
+
+# 🤝 Trade
+
+Steal a random card from an opponent, then give them a card.
