@@ -19,6 +19,9 @@ Every card in needs to be added to `resources/cards.json` in the following forma
 - `emoji`: An emoji that should represent the card, shown next to the title. (required)
 - `usable`: Whether the card can be played during normal turns (by using the _Play_ button in the menu) (default: `false`)
 - `explicit`: If set to `false`, the default Nope prompt is shown when this card is played. Setting this to `true` assumes that either a custom Nope mechanism is being used or the card cannot be noped. (default: `false`)
+- `min_cards_self`: The minimum number of cards that you must have for this card to be playable. (default: `0`)
+- `min_cards_others`: The minimum number of cards that any other player must have for this card to be playable. (default: `0`)
+- `combo`: The amount of this card you need for this card to be playable. (default: `0`)
 
 # Defining functions
 
