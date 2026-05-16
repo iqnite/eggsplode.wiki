@@ -179,6 +179,10 @@ Swap the top card with the bottom card on the deck.
 
 Steal a random card from an opponent, then give them a card.
 
+`trade`
+
 # 🏴‍☠️ Raid
 
 Steal a random card from an opponent, but they hide 2 cards before you do.
+
+`raid`
