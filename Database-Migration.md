@@ -1,7 +1,7 @@
 When a new database migration is needed, you can use the `aerich` tool to manage your migrations. First, you need to initialize the migration environment by running the following command:
 
 ```bash
-aerich init -t eggsplode.database.TORTOISE_ORM
+aerich init -t eggsplode.strings.tortoise_orm_config
 aerich init-db
 ```
 
