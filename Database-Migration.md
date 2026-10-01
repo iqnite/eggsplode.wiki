@@ -2,6 +2,7 @@ When a new database migration is needed, you can use the `aerich` tool to manage
 
 ```bash
 aerich init -t eggsplode.database.TORTOISE_ORM
+aerich init-db
 ```
 
 To create a new migration, run the following command in your terminal:
