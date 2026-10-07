@@ -1,5 +1,8 @@
 Recipes allow players to customize which and how many cards are used in a game.
 
+> [!TIP]
+> The easiest way to create custom recipes is through the [Recipe Maker](https://iqnite.github.io/eggsplode/recipemaker), which does not require editing JSON code.
+
 # Structure
 
 Every recipe is a JSON object that **can** have the following values:
