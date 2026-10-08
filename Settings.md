@@ -7,7 +7,7 @@ Game settings can be found below the *Players* list when sending `/start`.
 
 Recipes allow to customize which cards are used, how many of them are handed out to players, and much more. The dropdown menu allows to select one of the default recipes provided by Eggsplode, while the **Edit** button allows to enter custom ones.
 
-In addition to the default recipes, there are 5 custom recipe slots that can be used to save your own recipes. Select one of the "Custom recipe" options and click **Edit** to enter your own recipe.
+In addition to the default recipes, there are 4 custom recipe slots that can be used to save your own recipes. Select one of the "Custom recipe" options and click **Edit** to enter your own recipe.
 
 Clicking **Edit** while a default recipe is selected will not save your changes to any slot, but will allow to edit the recipe and test it out. To save your changes, select one of the "Custom recipe" options and click **Edit** again.
 
