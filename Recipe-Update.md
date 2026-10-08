@@ -41,3 +41,11 @@ No, like before, the default recipes cannot be overwritten. When you edit a defa
 ### What happens if I leave a game I have created?
 
 If you leave a game (by clicking the **Join** button), are the first player in the list, and have selected a custom recipe, that recipe will be stored in a temporary slot without affecting your saved custom recipes. The Recipe menu will then show the recipes of the new first player.
+
+### I have a custom recipe saved, but I can't see it when I join a game. Why?
+
+If you join a game where you are not the first player, your custom recipes will not be visible in the Recipe menu. Only the first player's recipes are shown to all players. If you want to use your custom recipe, you can create a new game with `/start`.
+
+### Didn't find what you were looking for?
+
+If you have more questions, you can check out the [Recipe guide](Recipes.md) or ask in the [Eggsplode Discord server](https://discord.gg/jhpjeS372p).
