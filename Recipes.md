@@ -13,6 +13,7 @@ Every recipe is a JSON object that **can** have the following values:
     "description": "A very cool recipe!",
     "emoji": "😎",
     "cards_per_player": 8,
+    "deck_size": 50,
     "cards": {
         "nope": 5,
         "attegg": 4
@@ -59,7 +60,7 @@ If only the amount is needed, the following short format can be used instead:
 ```
 
 > [!NOTE]
-> If the amount of **Eggsplode** and **Radioeggtive** cards in the deck is lower than the amount of players minus 1, additional **Eggsplode** cards will be inserted to reach that amount, regardless of the settings. This is to make sure that every player has a way to die, preventing the deck from running out of cards.
+> If the total amount of **Eggsplode** and **Radioeggtive** cards in the deck is lower than the amount of players minus 1, additional **Eggsplode** cards will be inserted to reach that amount, regardless of the settings. This is to make sure that every player has a way to die, preventing the deck from running out of cards.
 
 ## `auto_amount`
 
@@ -80,9 +81,7 @@ For example, if `hand_out` is 2 and `amount` is 4, every player will have 2 of t
 
 Starting at which amount of players the amount of cards should be multiplied.
 
-If set to 0 or `null`, the card will not be multiplied.
-
-The default value is 5.
+If set to 0 or `null`, the card will not be multiplied. The default value is 5.
 
 For example, if `expand_beyond` is 5 and `amount` is 4, there will be 4 of that card with 2-4 players, 8 with 5-8 players, 12 with 9-12 players, and so on.
 
