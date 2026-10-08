@@ -48,4 +48,4 @@ If you join a game where you are not the first player, your custom recipes will 
 
 ### Didn't find what you were looking for?
 
-If you have more questions, you can check out the [Recipe guide](Recipes.md) or ask in the [Eggsplode Discord server](https://discord.gg/jhpjeS372p).
+If you have more questions, you can check out the [Recipe guide](https://github.com/iqnite/eggsplode/wiki/Recipes) or ask in the [Eggsplode Discord server](https://discord.gg/jhpjeS372p).
