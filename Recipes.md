@@ -21,9 +21,9 @@ Every recipe is a JSON object that **can** have the following values:
 }
 ```
 
-- `name`: The name of the recipe, only used for default recipes.
-- `description`: The description of the recipe, only used for default recipes.
-- `emoji`: The emoji of the recipe, only used for default recipes.
+- `name`: The name to show in the Recipe dropdown menu.
+- `description`: The description to show in the Recipe dropdown menu.
+- `emoji`: The emoji to show in the Recipe dropdown menu.
 - `cards_per_player`: The **maximum** amount of cards handed out to each player at the beginning of the game. (default: `8`)
 - `deck_size`: The **maximum** amount of non-Eggsplode cards that can be on the deck after handing out and shuffling. Excessive cards will be removed from the deck to account for this setting.
 - `cards`: An object containing the cards used in the game. More about that in the [cards](#cards) section.
@@ -87,4 +87,4 @@ For example, if `expand_beyond` is 5 and `amount` is 4, there will be 4 of that 
 
 ## `preserve`
 
-If set to `true`, the card will not be removed to fit the **Maximum cards in deck** [setting](https://github.com/iqnite/eggsplode/wiki/Settings#balancing-settings).
+If set to `true`, the card will not be removed to fit the maximum deck size option.
