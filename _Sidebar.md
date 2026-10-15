@@ -1,6 +1,6 @@
-[🤖 **Install**](https://iqnite.github.io/eggsplode/install.html)
+[🤖 **Install**](https://iqnite.github.io/eggsplode/install)
 
-[🗨️ **Support and community server**](https://iqnite.github.io/eggsplode/discord.html)
+[🗨️ **Support and community server**](https://iqnite.github.io/eggsplode/discord)
 
 [🌐 **Website**](https://iqnite.github.io/eggsplode/)
 
