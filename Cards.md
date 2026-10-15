@@ -136,7 +136,7 @@ _Cannot be noped._
 
 # 🪦 Bury
 
-End your turn by looking at the top card and putting it back into the deck.
+End your turn by looking at the top card and putting it back into the deck wherever you want.
 
 `bury`
 
