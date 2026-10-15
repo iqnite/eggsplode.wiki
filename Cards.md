@@ -102,15 +102,15 @@ If you play this while under the effect of another (Targeted) Attegg, the amount
 
 # 🪄 Alter the Future
 
-Look at the next 3 cards on the deck and rearrange them in any or you want.
+Look at the next 3 cards on the deck and rearrange them how you want.
 
 `alter_future`
 
 # 🪄 Alter the Future NOW
 
-Look at the next 3 cards on the deck and rearrange them in any or you want.
+Look at the next 3 cards on the deck and rearrange them how you want.
 
-Can be played anytime.
+Can be played anytime, even if it's not your turn, except for when there's a prompt waiting for response.
 
 `alter_future_now`
 
