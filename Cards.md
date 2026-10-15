@@ -122,9 +122,6 @@ End your turn without drawing and reverse the order of play.
 
 # 🧪 Eggsperiment
 
-> [!NOTE]
-> This card was known as **🧠 Wise-Cracker** prior to version `1.5`.
-
 Make the player with the other Eggsperiment eggsplode or defuse.
 
 If no one has an Eggsperiment, you can take this card back, but everybody will know you have it, making you an easy target.
