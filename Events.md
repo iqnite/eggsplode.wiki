@@ -8,7 +8,7 @@ To subscribe (aka add functions) to an event, use `Event += Function`. To unsubs
 
 If the order of function subscription matters (e.g. a function needs to be called before another), use `Event.subscribe(Function, index=...)`, where the `index` is the position where the function will be inserted in the subscription list (`0` = first).
 
-> [!CAUTION]
+> [!WARNING]
 > You should not rely on the absolute index of a subscribed function, as it might shift if other functions are inserted before it.
 
 ## Notifying
