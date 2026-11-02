@@ -2,12 +2,13 @@ When a new database migration is needed, you can use the `tortoise` tool to mana
 
 ```bash
 tortoise init
+tortoise migrate
 ```
 
 To create a new migration, run the following command in your terminal:
 
 ```bash
-aerich makemigrations
+tortoise makemigrations
 ```
 
 After that, you can push the changes to the production server. Eggsplode will automatically detect the changes and apply them to the database.
