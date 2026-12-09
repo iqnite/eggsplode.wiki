@@ -36,7 +36,7 @@ When you start a game, your custom recipe's names and descriptions will be visib
 
 ### Can I modify the default recipes?
 
-No, like before, the default recipes cannot be overwritten. When you edit a default recipe, it will be stored in a temporary slot and will be lost when the game finishes. If you want to keep your changes, you can copy the code and paste it into one of your custom recipe slots.
+No, like before, the default recipes cannot be overwritten.
 
 ### What happens if I leave a game I have created?
 
